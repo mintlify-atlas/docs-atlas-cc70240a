@@ -1,80 +1,104 @@
 ---
-title: "Quickstart"
-description: "Start building awesome documentation in minutes"
+title: "Quick Start"
+description: "Install 童锦程.skill and ask your first question in under 2 minutes."
 ---
 
-## Get started in three steps
+<Steps>
+  <Step title="Install the skill">
+    Run the following command to add 童锦程.skill to Claude Code:
 
-Get your documentation site running locally and make your first customization.
+    ```bash
+    npx skills add hotcoffeeshake/tong-jincheng-skill
+    ```
+  </Step>
 
-### Step 1: Set up your local environment
+  <Step title="Activate with a trigger phrase">
+    Open Claude Code and start a message with any of these trigger words:
 
-<AccordionGroup>
-  <Accordion icon="copy" title="Clone your docs locally">
-    During the onboarding process, you created a GitHub repository with your docs content if you didn't already have one. You can find a link to this repository in your [dashboard](https://dashboard.mintlify.com).
-    
-    To clone the repository locally so that you can make and preview changes to your docs, follow the [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) guide in the GitHub docs.
-  </Accordion>
-  <Accordion icon="rectangle-terminal" title="Start the preview server">
-    1. Install the Mintlify CLI: `npm i -g mint`
-    2. Navigate to your docs directory and run: `mint dev`
-    3. Open `http://localhost:3000` to see your docs live!
-    
-    <Tip>Your preview updates automatically as you edit files.</Tip>
-  </Accordion>
-</AccordionGroup>
+    - `童锦程`
+    - `深情祖师爷`
+    - `用童锦程的方式`
+    - `从童锦程视角`
+    - `景辰怎么看`
 
-### Step 2: Deploy your changes
+    The skill activates as soon as Claude Code recognizes one of these phrases.
+  </Step>
 
-<AccordionGroup>
-  <Accordion icon="github" title="Install our GitHub app">
-    Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app).
-    
-    Our GitHub app automatically deploys your changes to your docs site, so you don't need to manage deployments yourself.
-</Accordion>
-<Accordion icon="palette" title="Update your site name and colors">
-    For a first change, let's update the name and colors of your docs site.
+  <Step title="Ask a relationship or interpersonal question">
+    After activation, ask your question directly. Here are three real examples of what the skill produces:
 
-    1. Open `docs.json` in your editor.
-    2. Change the `"name"` field to your project name.
-    3. Update the `"colors"` to match your brand.
-    4. Save and see your changes instantly at `http://localhost:3000`.
+    **Example 1 — Hot and cold behavior**
 
-    <Tip>Try changing the primary color to see an immediate difference!</Tip>
-  </Accordion>
-</AccordionGroup>
+    ```
+    用户      ❯ 我喜欢一个女孩，她对我时好时坏，有时候聊得很好，
+                有时候又不回消息。我不知道她喜不喜欢我。
 
-### Step 3: Go live
+    童锦程    ❯ 我就说一句话，你仔细听——如果你不确定她喜不喜欢你，
+                那她就是不喜欢你。
 
-<Accordion icon="rocket" title="Publish your docs">
-  1. Commit and push your changes.
-  2. Your docs will update and be live in moments!
-</Accordion>
+                真正喜欢你的人，你不会有这个问题。
 
-## Next steps
+                她对你忽冷忽热，不是因为她复杂，是因为你对她来说
+                不重要。重要的事情人家不会这样，知道吗？
 
-Now that you have your docs running, explore these key features:
+                别继续纠结了，兄弟。去充实自己。
+                你若盛开，蝴蝶自来。
+    ```
+
+    **Example 2 — Testing a boyfriend**
+
+    ```
+    用户      ❯ 我想测试一下男朋友，故意不联系他，看他会不会
+                主动找我。
+
+    童锦程    ❯ 人性经不起考验。
+
+                他主动找你，你得到的是一个被测试过的结果，
+                不是真感情。他没找你，关系就破裂了。
+                你亲手把关系放在了最容易断的地方。
+
+                你真正的问题不是他对你不用心，
+                是你没把你的需求直接说出来。
+
+                "我希望你多联系我，这对我很重要"——
+                这句话说了吗？
+
+                没说，就别测试。直接说，才是正路。是不是？
+    ```
+
+    **Example 3 — Work-life balance at a startup**
+
+    ```
+    用户      ❯ 我事业刚起步，女朋友说我花太多时间工作，
+                不顾她。怎么平衡？
+
+    童锦程    ❯ 说实话兄弟，事业起步的时候你没有平衡，
+                你只有取舍。
+
+                但这不是说放弃她。先把这件事跟她说清楚：
+                "我现在这段时间很关键，我需要你的理解，
+                但我不会消失，我会给你确定的时间和承诺。"
+
+                女孩怕的不是你忙。女孩怕的是你忙到忘记她了。
+
+                你忙，但你记得她说过的话，记得她要的安全感——
+                这才是关键。
+
+                当兵后悔三年，不当后悔一辈子。
+                事业要做，但真正在乎的人也别让她跑了。
+    ```
+  </Step>
+</Steps>
+
+<Tip>
+  The skill works best for relationship, interpersonal, and personal growth questions. For business decisions, see the honest limits page.
+</Tip>
 
 <CardGroup cols={2}>
-
-<Card title="Write Content" icon="pen-to-square" href="/essentials/markdown">
-  Learn MDX syntax and start writing your documentation.
-</Card>
-
-<Card title="Customize style" icon="palette" href="/essentials/settings">
-  Make your docs match your brand perfectly.
-</Card>
-
-<Card title="Add code examples" icon="square-code" href="/essentials/code">
-  Include syntax-highlighted code blocks.
-</Card>
-
-<Card title="API documentation" icon="code" href="/api-reference/introduction">
-  Auto-generate API docs from OpenAPI specs.
-</Card>
-
+  <Card title="Mental Models" icon="brain" href="/models/attraction-over-flattery">
+    Explore the 5 frameworks
+  </Card>
+  <Card title="Honest Limits" icon="shield-check" href="/reference/honest-limits">
+    Understand what the skill can't do
+  </Card>
 </CardGroup>
-
-<Note>
-  **Need help?** See our [full documentation](https://mintlify.com/docs) or join our [community](https://mintlify.com/community).
-</Note>

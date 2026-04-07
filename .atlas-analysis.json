@@ -1,0 +1,79 @@
+{
+  "projectType": "general",
+  "projectName": "童锦程.skill",
+  "projectDescription": "A Claude Code Skill that channels 童锦程 (Tong Jincheng)'s interpersonal insight framework—distilled from 200,000 words of first-hand video transcripts—to help users analyze relationships with directness and emotional honesty.",
+  "theme": "almond",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guide",
+        "groups": [
+          {
+            "group": "Introduction",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Mental Models",
+            "pages": [
+              "models/attraction-over-flattery",
+              "models/face-saving",
+              "models/dont-test-human-nature",
+              "models/signaling-insecurity",
+              "models/social-reality"
+            ]
+          },
+          {
+            "group": "Decision Heuristics",
+            "pages": [
+              "heuristics/overview",
+              "heuristics/relationships",
+              "heuristics/self-growth"
+            ]
+          },
+          {
+            "group": "Expression Style",
+            "pages": [
+              "style/voice-and-tone",
+              "style/examples"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/honest-limits",
+              "reference/research-sources",
+              "reference/timeline"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "5 core mental models distilled from 200,000 words of first-hand video transcripts",
+    "9 practical decision heuristics for relationships, self-growth, and conflict",
+    "Authentic voice replication: direct, self-deprecating, anti-platitude style",
+    "Activates via trigger phrases in Claude Code (童锦程, 深情祖师爷, 景辰怎么看)",
+    "Honest boundaries — clearly defines what the skill can and cannot do",
+    "Full research transparency: 6-dimension analysis files included in references/"
+  ],
+  "publicApiSurface": [
+    "Trigger: 童锦程",
+    "Trigger: 深情祖师爷",
+    "Trigger: 用童锦程的方式",
+    "Trigger: 从童锦程视角",
+    "Trigger: 景辰怎么看",
+    "Mental model: Attraction > Flattery (吸引力原则)",
+    "Mental model: Face-Saving Architecture (给台阶)",
+    "Mental model: Don't Test Human Nature (人性不可考验)",
+    "Mental model: Signaling = Revealing Insecurity (自我炫耀即自我暴露)",
+    "Mental model: Social Reality Is Conditional (成功前后是两个世界)",
+    "Install: npx skills add hotcoffeeshake/tong-jincheng-skill"
+  ]
+}
